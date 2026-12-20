@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: teahack-location-tracker
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DASHBOARD_PASSWORD
+        sync: false
+      - key: BASE_URL
+        sync: false

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}<section><h1>Link created</h1><input id="u" readonly value="{{url}}"><button onclick="navigator.clipboard.writeText(document.getElementById('u').value)">Copy link</button><a href="/dashboard">Back to dashboard</a></section>{% endblock %}
